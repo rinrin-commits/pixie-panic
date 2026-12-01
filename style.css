@@ -51,3 +51,24 @@ footer{text-align:center;background:#382747;color:white;padding:28px;font-size:1
 .talk-controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:17px}.talk-button{border:2px solid #342443;border-radius:13px;padding:11px 14px;font:900 11px Nunito;cursor:pointer;box-shadow:3px 3px #342443;transition:transform .12s,box-shadow .12s}.talk-button:active{transform:translate(2px,2px);box-shadow:1px 1px #342443}.primary-talk{background:#ff78bb;color:white}.secondary-talk{background:#eee4ff;color:#594176}.tiny-note{font-size:10px;color:#907d9b;margin:13px 0 0}
 .talking-stage.is-talking{animation:patchiBob .36s ease-in-out infinite alternate}@keyframes patchiBob{from{transform:translateY(0)}to{transform:translateY(-3px)}}
 @media(max-width:700px){.patchi-welcome{margin:0 12px 30px;padding:17px;border-radius:23px}.welcome-layout{grid-template-columns:1fr;gap:15px}.talking-stage{max-width:390px;width:100%;margin:auto}.dialogue-side{padding:0 3px}.speech-card{min-height:130px}.speech-card:before{left:35px;top:-11px;transform:rotate(135deg)}.speech-card p{font-size:17px;min-height:65px}.talk-controls{justify-content:center}.talk-button{flex:1;min-width:125px}}
+.patchi-moods {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.patchi-moods img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  border-radius: 18px;
+  background: #fff0fa;
+  padding: 8px;
+}
+
+@media (max-width: 600px) {
+  .patchi-moods {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
